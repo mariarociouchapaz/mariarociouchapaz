@@ -1,5 +1,8 @@
 ## A fullstack software developer
-👯 I’m looking to collaborate on AI automatization
+
+👯 I’m looking to collaborate on AI automatization and development
+🌱 I’m currently learning AT development
+🔭 I’m currently working on AVANDE Company
 
 
 <!--
