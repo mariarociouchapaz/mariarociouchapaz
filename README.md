@@ -9,18 +9,23 @@ Outside of technology, I enjoy cinema and sports.
 
 👯 I’m looking to collaborate on AI automatization and development
 
-🌱 I’m currently learning AT development
+🌱 I’m currently learning AI development
 
 🔭 I’m currently working on AVANDE Company
 
-🧰 Toolbox
+🧰 **Toolbox**
 
 - .Net
 - Slack 
 - n8n 
 - AI agents
 
+🤝 Let's Connect!
+I'd love to connect with people who share similar interests.
 
+📫 LinkedIn: Rocio Ucha
+
+✨ Keep learning, keep exploring!
 <!--
 **mariarociouchapaz/mariarociouchapaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
