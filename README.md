@@ -6,7 +6,10 @@
 
 🔭 I’m currently working on AVANDE Company
 
+🧰 Toolbox
+Notion Slack n8n AI agents Figma
 
+Tech stack
 
 <!--
 **mariarociouchapaz/mariarociouchapaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
