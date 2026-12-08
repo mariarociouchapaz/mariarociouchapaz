@@ -23,7 +23,7 @@ Outside of technology, I enjoy cinema and sports.
 🤝 Let's Connect!
 I'd love to connect with people who share similar interests.
 
-📫 LinkedIn: Rocio Ucha
+📫 LinkedIn: https://www.linkedin.com/in/rocioucha/
 
 ✨ Keep learning, keep exploring!
 <!--
